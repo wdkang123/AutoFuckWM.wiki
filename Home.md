@@ -1,8 +1,6 @@
 Welcome to the AutoFuckWM wiki!
 # 正在施工···
 
-# Wiki - 使用说明书
-
 # 1.执行的逻辑为：
 
 1 - 登录 拿到 deviceId
